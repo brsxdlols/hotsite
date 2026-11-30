@@ -611,6 +611,25 @@ a {
   object-position: center 20%; /* Mantenha aquele ajuste que fizemos para o rosto */
 }
 
+@media (min-width: 1041px) {
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+
+  .visual-card {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+  }
+
+  .visual-card img {
+    display: block;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
 
 .visual-badge {
   position: absolute;
