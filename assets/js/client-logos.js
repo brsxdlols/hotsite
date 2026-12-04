@@ -1,4 +1,5 @@
 window.CLIENT_LOGOS = [
+  { file: 'Logo-Alport-Telecom.jpg', name: 'ALPORT TELECOM' },
   { file: 'Logo-Fibratelecom.jpg', name: 'FIBRA TELECOM' },
   { file: 'Logo-Redemaisinternet.jpg', name: 'REDE MAIS' },
   { file: 'Logo-Sergiotransportes.jpg', name: 'SERGIO TRANSPORTES' },  
