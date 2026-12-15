@@ -179,8 +179,6 @@ a {
   background: linear-gradient(135deg, #a93636, #7d2727);
   box-shadow: 0 6px 16px rgba(125, 39, 39, 0.3);
   color: var(--white);
-  font-size: clamp(0.7rem, 0.8vw, 0.86rem);
-  font-weight: 800;
 }
 
 .nav-links a.sos-nav-link:hover {
@@ -190,7 +188,6 @@ a {
 
 .nav-links a.sos-network-nav-link {
   padding: 0.48rem 0.55rem;
-  font-size: clamp(0.64rem, 0.68vw, 0.74rem);
 }
 
 .sos-network-section {
@@ -198,7 +195,7 @@ a {
 }
 
 .sos-network-page {
-  min-height: calc(100vh - 76px);
+  min-height: calc(100vh - 77px);
   padding: clamp(2.5rem, 8vh, 5rem) 0;
   background: radial-gradient(ellipse at 50% 28%, rgba(151, 34, 43, 0.13), transparent 60%);
 }
@@ -345,6 +342,137 @@ a {
 .sos-network-telegram:hover {
   background: rgba(47, 66, 86, 0.85);
   color: var(--white);
+}
+
+.consultoria-page {
+  min-height: calc(100vh - 77px);
+  padding: clamp(2rem, 5vh, 3rem) 0;
+  background: radial-gradient(ellipse at 50% 28%, rgba(34, 197, 94, 0.12), transparent 60%);
+}
+
+.consultoria-page-intro {
+  max-width: 850px;
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.consultoria-page-intro h1 {
+  margin: 0.45rem 0 0.65rem;
+  color: var(--white);
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.consultoria-page-intro > p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--neutral-500);
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+}
+
+.consultoria-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(300px, 360px);
+  align-items: center;
+  gap: 1.5rem;
+  padding: clamp(2rem, 5vw, 4rem);
+  border: 1px solid rgba(74, 222, 128, 0.55);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, rgba(20, 83, 45, 0.5), rgba(20, 55, 39, 0.72) 65%, rgba(24, 35, 49, 0.95));
+  box-shadow: inset 0 0 28px rgba(74, 222, 128, 0.08), 0 12px 30px rgba(11, 48, 29, 0.24);
+}
+
+.consultoria-icon {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  place-items: center;
+  border: 1px solid rgba(187, 247, 208, 0.4);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #2f9e5b, #176239);
+  color: var(--white);
+  font-size: 1.7rem;
+  box-shadow: 0 0 24px rgba(74, 222, 128, 0.18);
+}
+
+.consultoria-copy h2 {
+  margin: 0.35rem 0 0.5rem;
+  color: var(--white);
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  line-height: 1.2;
+}
+
+.consultoria-copy > p:not(.eyebrow) {
+  margin: 0;
+  color: var(--neutral-500);
+}
+
+.consultoria-phone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.consultoria-phone a {
+  color: #86efac;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.consultoria-phone a:hover {
+  color: var(--white);
+}
+
+.consultoria-phone span {
+  color: #b7d9c2;
+  font-size: 0.9rem;
+}
+
+.consultoria-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.consultoria-actions-label {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #c9ead3;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.consultoria-actions .consultoria-action {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid rgba(134, 239, 172, 0.28);
+  border-radius: 999px;
+  background: rgba(26, 107, 62, 0.42);
+  color: var(--white);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.consultoria-actions .consultoria-action:hover {
+  transform: translateY(-1px);
+  border-color: rgba(134, 239, 172, 0.6);
+  background: rgba(38, 135, 78, 0.62);
+}
+
+.consultoria-actions .consultoria-action:focus-visible {
+  outline: 2px solid #86efac;
+  outline-offset: 3px;
 }
 
 .btn {
@@ -1378,8 +1506,36 @@ a {
 }
 
 @media (max-width: 760px) {
+  .nav-content {
+    width: 100%;
+  }
+
   .section {
     padding: 4.2rem 0;
+  }
+
+  .consultoria-page {
+    padding: 2.5rem 0;
+  }
+
+  .consultoria-page-intro {
+    margin-bottom: 1.5rem;
+  }
+
+  .consultoria-card {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+  }
+
+  .consultoria-phone {
+    justify-content: center;
+  }
+
+  .consultoria-actions {
+    width: 100%;
   }
 
   .sos-network-card {
@@ -1391,7 +1547,7 @@ a {
   }
 
   .sos-network-page {
-    min-height: calc(100vh - 76px);
+    min-height: calc(100vh - 77px);
     padding: 2.5rem 0;
   }
 

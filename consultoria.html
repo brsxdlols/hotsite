@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel="icon" type="image/x-icon" href="assets/images/bruno-fontes.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consultoria profissional em redes e infraestrutura para provedores. Entre em contato com Bruno Fontes.">
+  <title>Consultoria | Bruno Fontes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img class="brand-logo" src="assets/images/bruno-fontes-logo-correta.png?v=4" alt="Bruno Fontes Network Consulting">
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="mk-auth.html#suporte-local" class="sos-nav-link"><i class="fa fa-exclamation-circle" aria-hidden="true"></i> SOS MK-AUTH</a>
+        <a href="sos-rede-parada.html?v=2" class="sos-nav-link sos-network-nav-link"><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> SOS REDE PARADA</a>
+        <a href="cft.html">CFT</a>
+        <a href="scm.html">SCM</a>
+        <a href="consultoria.html" aria-current="page">Consultoria</a>
+        <a href="mk-auth.html">MK-AUTH</a>
+        <a href="index.html#tecnologias">Experiência</a>
+        <a href="clientes.html">Clientes</a>
+      </nav>
+      <a href="#consultoria-card" class="btn btn-primary nav-cta">Ver contatos</a>
+      <button class="menu-toggle" aria-label="Abrir menu" id="menuToggle">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+        <a href="index.html" class="mobile-menu-link">Home</a>
+        <a href="mk-auth.html#suporte-local" class="mobile-menu-link sos-mobile-link">SOS MK-AUTH</a>
+        <a href="sos-rede-parada.html?v=2" class="mobile-menu-link sos-network-mobile-link">SOS REDE PARADA</a>
+        <a href="cft.html" class="mobile-menu-link">CFT</a>
+        <a href="scm.html" class="mobile-menu-link">SCM</a>
+        <a href="consultoria.html" class="mobile-menu-link" aria-current="page">Consultoria</a>
+        <a href="mk-auth.html" class="mobile-menu-link">MK-AUTH</a>
+        <a href="index.html#tecnologias" class="mobile-menu-link">Experiência</a>
+        <a href="clientes.html" class="mobile-menu-link">Clientes</a>
+        <a href="#consultoria-card" class="btn btn-primary mobile-menu-btn">Ver contatos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="consultoria-page">
+    <div class="container">
+      <header class="consultoria-page-intro">
+        <p class="eyebrow">Consultoria profissional para provedores</p>
+        <h1>Vamos falar sobre sua operação!</h1>
+        <p>Atuação em redes e infraestrutura para provedores, com foco em estabilidade, expansão e eficiência operacional.</p>
+      </header>
+      <section aria-labelledby="consultoria-title">
+        <div class="consultoria-card" id="consultoria-card">
+          <div class="consultoria-icon" aria-hidden="true">
+            <i class="fa fa-comments-o"></i>
+          </div>
+          <div class="consultoria-copy">
+            <p class="eyebrow">Fale com Bruno Fontes</p>
+            <h2 id="consultoria-title">Consultoria em redes e infraestrutura</h2>
+            <p>Converse sobre os desafios e os próximos passos da operação do seu provedor.</p>
+            <div class="consultoria-phone">
+              <a href="tel:+5516988778656">(16) 98877-8656</a>
+              <span>Consultoria profissional para provedores</span>
+            </div>
+          </div>
+          <div class="consultoria-actions" aria-label="Canais de contato">
+            <p class="consultoria-actions-label">Escolha seu canal de contato:</p>
+            <a href="tel:+5516988778656" class="consultoria-action">
+              <i class="fa fa-phone" aria-hidden="true"></i> Ligar agora
+            </a>
+            <a href="https://wa.me/5516988778656?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20consultoria%20em%20redes%20e%20infraestrutura."
+              class="consultoria-action" target="_blank" rel="noopener noreferrer">
+              <i class="fa fa-whatsapp" aria-hidden="true"></i> WhatsApp
+            </a>
+            <a href="https://t.me/Bruno_Fontes" class="consultoria-action" target="_blank" rel="noopener noreferrer">
+              <i class="fa fa-telegram" aria-hidden="true"></i> Telegram
+            </a>
+            <a href="mailto:brunoxdlols@hotmail.com" class="consultoria-action">
+              <i class="fa fa-envelope" aria-hidden="true"></i> E-mail
+            </a>
+            <a href="https://www.linkedin.com/in/bruno-fontes-ab7091301/" class="consultoria-action" target="_blank" rel="noopener noreferrer">
+              <i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuToggle?.addEventListener('click', (event) => {
+      event.stopPropagation();
+      mobileMenu?.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+      document.body.classList.toggle('menu-open');
+    });
+
+    document.querySelectorAll('.mobile-menu-link, .mobile-menu-btn').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu?.classList.remove('active');
+        menuToggle?.classList.remove('active');
+        document.body.classList.remove('menu-open');
+      });
+    });
+
+    document.addEventListener('click', (event) => {
+      if (mobileMenu?.classList.contains('active') &&
+          !mobileMenu.contains(event.target) &&
+          !menuToggle.contains(event.target)) {
+        mobileMenu.classList.remove('active');
+        menuToggle.classList.remove('active');
+        document.body.classList.remove('menu-open');
+      }
+    });
+  </script>
+</body>
+
+</html>
