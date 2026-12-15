@@ -53,6 +53,7 @@ window.CLIENT_LOGOS = [
   { file: 'Logo-Extremenet.png', name: 'Extremenet' },
   { file: 'Logo-Redefast.jpg', name: 'Redefast' },
   { file: 'Logo-ConnectProvedor.png', name: 'Connect Provedor' },
+  { file: 'Logo-Curitiba-Connect.png', name: 'CURITIBA CONNECT' },
   { file: 'Logo-Flippnet.jpg', name: 'Flippnet' },
   { file: 'Logo-Jnet.jpg', name: 'Jnet' },
   { file: 'Logo-Upline.jpg', name: 'Upline' },
